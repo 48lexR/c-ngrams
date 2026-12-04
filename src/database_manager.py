@@ -2,7 +2,8 @@
 
 import json
 import sqlite3
-from typing import Optional
+from collections import defaultdict
+from typing import Any
 
 
 def _encode(tokens) -> str:
@@ -14,7 +15,6 @@ def _decode(text: str) -> tuple:
     return tuple(json.loads(text))
 
 
-from typing import Any, Optional
 class DatabaseManager:
     """
     I wish I could just have a giant hash table stored on disk
@@ -28,49 +28,72 @@ class DatabaseManager:
 
     fname: str
     db: Any
-    total_seen: int
 
     def __init__(self, fname: str = "grams.db"):
         self.fname = fname
-        self.db = sqlite3.connect(fname)
-        self.total_seen = 0
+        # Several training processes write to this file at once; wait for
+        # each other's locks instead of failing with "database is locked".
+        self.db = sqlite3.connect(fname, timeout=300)
+        self.db.execute("PRAGMA journal_mode=WAL")
+
+    def close(self):
+        self.db.close()
 
     @staticmethod
-    def _table(n: int) -> str:
-        return f"grams_{int(n)}"
+    def _table(n: int, system: str = "") -> str:
+        if system not in ("", "c"):
+            raise ValueError(f"Unknown tokenizer system: {system!r}")
+        return f"grams_{system or 'char'}_{int(n)}"
 
-    def create_table(self, n: int):
-        cur = self.db.cursor()
-        cur.execute(f"""CREATE TABLE IF NOT EXISTS {self._table(n)}(
-        gram TEXT PRIMARY KEY,
-        n_occurrences INT
-        )""")
-        self.db.commit()
+    def has_table(self, n: int, system: str = "") -> bool:
+        row = self.db.execute(
+            "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?",
+            (self._table(n, system),),
+        ).fetchone()
+        return row is not None
 
-    def get_ngram(self, ngram: str, n: int) -> tuple[Optional[tuple], bool]:
-        """Returns (row, not_found). row is (n_occurrences, probability) or None."""
-        cur = self.db.cursor()
-        res = cur.execute(f"SELECT n_occurrences FROM {self._table(n)} WHERE gram = ?", (ngram,))
-        row = res.fetchone()
-        if row is None:
-            return (None, True)
-        occ = row[0]
-        prob = occ / self.total_seen if self.total_seen else 0.0
-        return ((occ, prob), False)
+    def save_counts(self, grams: dict[tuple, int], n: int, system: str = ""):
+        """
+        Replace the stored (system, n) model with these n-gram counts.
+        Keys are n-token tuples; values are occurrence counts.
+        """
+        table = self._table(n, system)
 
-    def save_ngram(self, ngram: str, n: int, occurrences: int = 1) -> tuple[list, bool]:
-        self.create_table(n)
-        row, not_found = self.get_ngram(ngram, n)
-        cur = self.db.cursor()
-        self.total_seen += occurrences
+        context_totals: dict[tuple, int] = defaultdict(int)
+        for gram, count in grams.items():
+            context_totals[gram[:-1]] += count
 
-        if not_found:
-            cur.execute(f"INSERT INTO {self._table(n)} VALUES (?, ?)", (ngram, occurrences))
-            self.db.commit()
-            return ([occurrences, occurrences / self.total_seen], True)
+        rows = (
+            (_encode(gram[:-1]), gram[-1], count, count / context_totals[gram[:-1]])
+            for gram, count in grams.items()
+        )
 
-        occ, _ = row
-        new_occ = occ + occurrences
-        cur.execute(f"UPDATE {self._table(n)} SET n_occurrences = ? WHERE gram = ?", (new_occ, ngram))
-        self.db.commit()
-        return ([new_occ, new_occ / self.total_seen], True)
+        with self.db:  # one transaction: commit on success, roll back on error
+            self.db.execute(f"DROP TABLE IF EXISTS {table}")
+            self.db.execute(f"""CREATE TABLE {table}(
+                context TEXT NOT NULL,
+                token TEXT NOT NULL,
+                n_occurrences INTEGER NOT NULL,
+                probability REAL NOT NULL,
+                PRIMARY KEY (context, token)
+            )""")
+            self.db.executemany(f"INSERT INTO {table} VALUES (?, ?, ?, ?)", rows)
+
+    def contexts(self, n: int, system: str = "") -> tuple[list[tuple], list[int]]:
+        """All contexts, with how often each occurred (for weighted sampling)."""
+        res = self.db.execute(
+            f"SELECT context, SUM(n_occurrences) FROM {self._table(n, system)} GROUP BY context"
+        )
+        contexts, weights = [], []
+        for context, total in res:
+            contexts.append(_decode(context))
+            weights.append(total)
+        return contexts, weights
+
+    def next_tokens(self, context, n: int, system: str = "") -> list[tuple[str, float]]:
+        """(token, P(token | context)) for every token seen after this context."""
+        res = self.db.execute(
+            f"SELECT token, probability FROM {self._table(n, system)} WHERE context = ?",
+            (_encode(context),),
+        )
+        return res.fetchall()

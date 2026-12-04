@@ -1,0 +1,478 @@
+%PDF-1.7
+%‚„œ”
+3 0 obj << /Contents [4 0 R  ]
+/Group << /CS /DeviceRGB
+/S /Transparency
+>>
+/Parent 2 0 R
+/Type /Page
+>>
+endobj
+4 0 obj << /Length 5881
+>>
+stream
+q 1 0 0 1 0 0 cm
+1 J
+1 j
+0.4 w
+0 g
+q BT
+1 0 0 1 142.008 669.000 Tm
+
+0 Tc
+0 g
+0.000 0 Td
+1 0 0 1 142.008 669.000 Tm
+0 Tc
+/F37 12 Tf
+0.000 Tw [ (Can W) 65.000 (e Model Pr) 18.000 (ogramming Languages with N-Gram Models?)] TJ
+-70.008 0 Td
+1 0 0 1 72.000 642.000 Tm
+0 Tc
+0.000 0 Td
+1 0 0 1 72.000 642.000 Tm
+0 Tc
+200.990 0 Td
+1 0 0 1 272.990 618.000 Tm
+0 Tc
+/F39 10 Tf
+0.000 Tw [ (Micajah Bullar) 37.000 (d)] TJ
+9.545 0 Td
+1 0 0 1 282.535 558.000 Tm
+0 Tc
+0.000 Tw [ (ABSTRA) 30.000 (CT)] TJ
+-146.535 0 Td
+1 0 0 1 136.000 534.000 Tm
+0 Tc
+/F5 10 Tf
+1.678 Tw [ (Programming languages tend to be hea) 20.000 (vily biased to) 25.000 (w) 10.000 (ards certain tok) 10.000 (ens in ne) 15.000 (xt-tok) 10.000 (en)] TJ
+-25.000 0 Td
+1 0 0 1 111.000 522.000 Tm
+0 Tc
+1.000 Tw [ (prediction models because of rigid syntax requirements and repetiti) 25.000 (v) 15.000 (e programming tasks. Can)] TJ
+0.000 0 Td
+1 0 0 1 111.000 510.000 Tm
+0 Tc
+1.608 Tw [ (we therefore use an n-gram model to model programming? This project uses n-gram models)] TJ
+0.000 0 Td
+1 0 0 1 111.000 498.000 Tm
+0 Tc
+1.550 Tw [ (from 2 to 30 trained on pieces of the net/ipv4 Linux k) 10.000 (ernel to e) 25.000 (v) 25.000 (aluate dif) 25.000 (ferent models and)] TJ
+0.000 0 Td
+1 0 0 1 111.000 486.000 Tm
+0 Tc
+0.295 Tw [ (smoothing algorithms. The results sho) 25.000 (w that it is dif) 25.000 (Äcult to model programming languages with)] TJ
+0.000 0 Td
+1 0 0 1 111.000 474.000 Tm
+0 Tc
+0.000 Tw [ (n-gram models. Future e) 15.000 (xperiments should compare n-gram models to modern transformers.)] TJ
+-39.000 0 Td
+1 0 0 1 72.000 426.000 Tm
+0 Tc
+0.000 0 Td
+1 0 0 1 72.000 426.000 Tm
+0 Tc
+/F37 10 Tf
+0.000 Tw [ (Backgr) 18.000 (ound)] TJ
+25.000 0 Td
+1 0 0 1 97.000 398.400 Tm
+0 Tc
+/F5 10 Tf
+0.199 Tw [ (Programming has al) 10.000 (w) 10.000 (ays been biased to) 25.000 (w) 10.000 (ards certain ne) 15.000 (xt tok) 10.000 (ens. Unlik) 10.000 (e natural language, programming lan-)] TJ
+-25.000 0 Td
+1 0 0 1 72.000 386.400 Tm
+0 Tc
+0.079 Tw [ (guages are b) 20.000 (uilt to be parsed, interpreted, and sometimes compiled by human-made tools that need to run quickly) 65.000 (, so)] TJ
+0.000 0 Td
+1 0 0 1 72.000 374.400 Tm
+0 Tc
+0.010 Tw [ (syntax that is easy to understand and easy to parse is a must. As a result, programming syntax is simple, using as fe) 25.000 (w)] TJ
+0.000 0 Td
+1 0 0 1 72.000 362.400 Tm
+0 Tc
+1.052 Tw [  (k) 10.000 (e) 15.000 (yw) 10.000 (ords as possible. All programming lang) 5.000 (auges function in the conte) 15.000 (xt of the original T) 45.000 (uring Machine, and so)] TJ
+0.000 0 Td
+1 0 0 1 72.000 350.400 Tm
+0 Tc
+0.000 Tw [ (the) 15.000 (y are all abstractions on top of that fundamental concept.)] TJ
+25.000 0 Td
+1 0 0 1 97.000 322.800 Tm
+0 Tc
+0.534 Tw [ (Because programming languages require such strict syntax, the ne) 15.000 (xt w) 10.000 (ord or character is often already deter) 20.000 (-)] TJ
+-25.000 0 Td
+1 0 0 1 72.000 310.800 Tm
+0 Tc
+0.000 Tw [ (mined from conte) 15.000 (xt. Consider the for) 20.000 (-i loop in C, which almost al) 10.000 (w) 10.000 (ays has the follo) 25.000 (wing form:)] TJ
+25.000 0 Td
+1 0 0 1 97.000 283.200 Tm
+0 Tc
+0.000 Tw [ (for \(int i = 0; i < n; i++ \) {)] TJ
+0.000 0 Td
+1 0 0 1 97.000 255.600 Tm
+0 Tc
+0.734 Tw [ (The GNU C Compiler \(GCC\) reads this as Äfteen tok) 10.000 (ens: the for k) 10.000 (e) 15.000 (yw) 10.000 (ord, an open parenthesis, the int k) 10.000 (e) 15.000 (y-)] TJ
+-25.000 0 Td
+1 0 0 1 72.000 243.600 Tm
+0 Tc
+0.590 Tw [  (w) 10.000 (ord, i, = operator) 40.000 (, 0, ;, i, < operator) 40.000 (, n, ;, i, ++ operator) 40.000 (, \), and {. It can easily be inferred that, since it starts with)] TJ
+0.000 0 Td
+1 0 0 1 72.000 231.600 Tm
+0 Tc
+0.617 Tw [ (for) 40.000 (, it will ha) 20.000 (v) 15.000 (e some iterator \(i\) and count up \(++\) until it reaches a certain v) 25.000 (alue \(n,\) at which point the loop will)] TJ
+0.000 0 Td
+1 0 0 1 72.000 219.600 Tm
+0 Tc
+0.148 Tw [  (e) 15.000 (xit. This e) 15.000 (xact line, sparing v) 25.000 (ariable names, is probably in e) 25.000 (v) 15.000 (ery code base written in C because it is the f) 10.000 (astest w) 10.000 (ay)] TJ
+0.000 0 Td
+1 0 0 1 72.000 207.600 Tm
+0 Tc
+0.404 Tw [ (to iterate o) 15.000 (v) 15.000 (er n items. Another e) 15.000 (xample could be the program entrypoint for GCC, which is written e) 25.000 (v) 15.000 (erywhere al-)] TJ
+0.000 0 Td
+1 0 0 1 72.000 195.600 Tm
+0 Tc
+0.000 Tw [ (most e) 15.000 (xactly lik) 10.000 (e this:)] TJ
+25.000 0 Td
+1 0 0 1 97.000 168.000 Tm
+0 Tc
+0.000 Tw [ (int main\(int ar) 18.000 (gc, char** ar) 18.000 (gv\) {)] TJ
+0.000 0 Td
+1 0 0 1 97.000 140.400 Tm
+0 Tc
+0.088 Tw [ (The "main" function, as most C programmers kno) 25.000 (w it, is a required entrypoint for an) 15.000 (y ne) 25.000 (w C e) 15.000 (x) 15.000 (ecutable, so it,)] TJ
+-25.000 0 Td
+1 0 0 1 72.000 128.400 Tm
+0 Tc
+0.201 Tw [ (too, is in nearly e) 25.000 (v) 15.000 (ery C code base in the w) 10.000 (orld. Since these one-liners are so common, a n-gram model may be able)] TJ
+0.000 0 Td
+1 0 0 1 72.000 116.400 Tm
+0 Tc
+0.000 Tw [ (to pick up on them when e) 25.000 (v) 25.000 (aluating or generating code, especially at higher v) 25.000 (alues of n.)] TJ
+25.000 0 Td
+1 0 0 1 97.000 88.800 Tm
+0 Tc
+0.008 Tw [ (This project in) 40.000 (v) 15.000 (estig) 5.000 (ates the follo) 25.000 (wing speciÄc questions: can n-gram models ef) 25.000 (fecti) 25.000 (v) 15.000 (ely model and generate C)] TJ
+-25.000 0 Td
+1 0 0 1 72.000 76.800 Tm
+0 Tc
+0.339 Tw [ (code; and what ef) 25.000 (fects do windo) 25.000 (w size \(n-v) 25.000 (alue\), smoothing algorithms, and dif) 25.000 (ferent tok) 10.000 (enizers ha) 20.000 (v) 15.000 (e on o) 15.000 (v) 15.000 (erall ef-)] TJ
+0.000 0 Td
+1 0 0 1 72.000 64.800 Tm
+0 Tc
+0.000 Tw [ (fecti) 25.000 (v) 15.000 (eness?)] TJ
+198.455 0 Td
+1 0 0 1 270.455 36.000 Tm
+0 Tc
+0.000 Tw [ (3 December 2026) -19845.500 ] TJ
+1 0 0 1 540.000 0.000 Tm
+0 Tc
+ET Q
+0 G
+Q
+endstream
+endobj
+6 0 obj << /Contents [7 0 R  ]
+/Group << /CS /DeviceRGB
+/S /Transparency
+>>
+/Parent 2 0 R
+/Type /Page
+>>
+endobj
+7 0 obj << /Length 5132
+>>
+stream
+q 1 0 0 1 0 0 cm
+1 J
+1 j
+0.4 w
+0 G
+q BT
+1 0 0 1 540.000 0.000 Tm
+0 g
+0 Tc
+-239.830 0 Td
+1 0 0 1 300.170 744.000 Tm
+0 Tc
+/F5 10 Tf
+0.000 Tw [ (-2-) -22817.000 ] TJ
+-228.170 0 Td
+1 0 0 1 72.000 708.000 Tm
+0 Tc
+0.000 0 Td
+1 0 0 1 72.000 708.000 Tm
+0 Tc
+/F37 10 Tf
+0.000 Tw [ (Data and Methodology)] TJ
+25.000 0 Td
+1 0 0 1 97.000 680.400 Tm
+0 Tc
+/F5 10 Tf
+1.055 Tw [ (The C programming language w) 10.000 (as chosen for this project because of its a) 20.000 (v) 25.000 (ailablility and documentation. C)] TJ
+-25.000 0 Td
+1 0 0 1 72.000 668.400 Tm
+0 Tc
+0.454 Tw [ (Äles are tok) 10.000 (enized both character) 20.000 (-by-character and by symbol \(i.e. k) 10.000 (e) 15.000 (yw) 10.000 (ords and v) 25.000 (ariable names\). This project uses)] TJ
+0.000 0 Td
+1 0 0 1 72.000 656.400 Tm
+0 Tc
+0.000 Tw [ (the CLe) 15.000 (x) 15.000 (er Python library to parse C code as GCC w) 10.000 (ould.)] TJ
+25.000 0 Td
+1 0 0 1 97.000 628.800 Tm
+0 Tc
+0.700 Tw [ (Potential dra) 15.000 (wbacks of choosing C as the language of choice include ho) 25.000 (w C handles strings and ho) 25.000 (w it han-)] TJ
+-25.000 0 Td
+1 0 0 1 72.000 616.800 Tm
+0 Tc
+0.261 Tw [ (dles symbols. In C, strings are stored as ra) 15.000 (w bytes \(ASCII\) in the data section of the program, and later decay into a)] TJ
+0.000 0 Td
+1 0 0 1 72.000 604.800 Tm
+0 Tc
+0.021 Tw [ (pointer to the base of the byte array) 65.000 (, so strings are parsed as single, unbreakable tok) 10.000 (ens, re) 15.000 (g) 5.000 (ardless of length. Also, in)] TJ
+0.000 0 Td
+1 0 0 1 72.000 592.800 Tm
+0 Tc
+0.809 Tw [ (C, symbols lik) 10.000 (e v) 25.000 (ariable names aren') 18.000 (t preserv) 15.000 (ed when being parsed because v) 25.000 (ariable names are not allo) 25.000 (wed in as-)] TJ
+0.000 0 Td
+1 0 0 1 72.000 580.800 Tm
+0 Tc
+0.000 Tw [ (sembly or machine code.)] TJ
+25.000 0 Td
+1 0 0 1 97.000 553.200 Tm
+0 Tc
+0.529 Tw [ (Since the size of a single C Äle is arbitrary) 65.000 (, gross natural-log loss \(NLL\) is not enough to e) 25.000 (v) 25.000 (aluate the model)] TJ
+-25.000 0 Td
+1 0 0 1 72.000 541.200 Tm
+0 Tc
+0.517 Tw [ (alone. This project uses gross NLL per testing Äle, a) 20.000 (v) 15.000 (erage NLL per windo) 25.000 (w) 65.000 (, gross perple) 15.000 (xity per Äle, and a) 20.000 (v) 15.000 (erage)] TJ
+0.000 0 Td
+1 0 0 1 72.000 529.200 Tm
+0 Tc
+0.546 Tw [ (perple) 15.000 (xity per windo) 25.000 (w to e) 25.000 (v) 25.000 (aluate n-gram models. A model is said to be "better" than another if both its perple) 15.000 (xity)] TJ
+0.000 0 Td
+1 0 0 1 72.000 517.200 Tm
+0 Tc
+0.000 Tw [ (and NLL are less.)] TJ
+25.000 0 Td
+1 0 0 1 97.000 489.600 Tm
+0 Tc
+0.513 Tw [ (The n-gram models are constructed and tested using tcp Äles from the net/ipv4 directory in the Linux k) 10.000 (ernel.)] TJ
+-25.000 0 Td
+1 0 0 1 72.000 477.600 Tm
+0 Tc
+0.200 Tw [ (Models are b) 20.000 (uilt and tested with a 90-10 testing-training split. The resulting windo) 25.000 (ws \(grams\) and their probabilities)] TJ
+0.000 0 Td
+1 0 0 1 72.000 465.600 Tm
+0 Tc
+0.000 Tw [ (are stored in a SQlite database.)] TJ
+25.000 0 Td
+1 0 0 1 97.000 438.000 Tm
+0 Tc
+0.376 Tw [ (The smoothing algorithms for this project were Laplace \(add-1\) smoothing, add-k smoothing \(for dif) 25.000 (fering k-)] TJ
+-25.000 0 Td
+1 0 0 1 72.000 426.000 Tm
+0 Tc
+1.334 Tw [  (v) 25.000 (alues\), and stupid-back) 10.000 (of) 25.000 (f. It is e) 15.000 (xpected that stupid-back) 10.000 (of) 25.000 (f will perform better than the other smoothing algo-)] TJ
+0.000 0 Td
+1 0 0 1 72.000 414.000 Tm
+0 Tc
+0.000 Tw [ (rithms.)] TJ
+25.000 0 Td
+1 0 0 1 97.000 386.400 Tm
+0 Tc
+0.153 Tw [ (Models are also tested on code generation. Code generation is limited to 4,000 tok) 10.000 (ens at a maximum. Because)] TJ
+-25.000 0 Td
+1 0 0 1 72.000 374.400 Tm
+0 Tc
+0.246 Tw [ (the C compiler does not preserv) 15.000 (e v) 25.000 (ariable names, sample names \(lik) 10.000 (e, i, j, k, t, and b) 20.000 (uf\) are inserted where a symbol)] TJ
+0.000 0 Td
+1 0 0 1 72.000 362.400 Tm
+0 Tc
+0.148 Tw [  (w) 10.000 (ould otherwise be e) 15.000 (xpected at random. In practice, the C compiler creates an abstract syntax tree, then use the syn-)] TJ
+0.000 0 Td
+1 0 0 1 72.000 350.400 Tm
+0 Tc
+0.232 Tw [ (tax tree to generate assembly code. Finally) 65.000 (, it optimizes the assembly code and hands it of) 25.000 (f to the link) 10.000 (er to Änish the)] TJ
+0.000 0 Td
+1 0 0 1 72.000 338.400 Tm
+0 Tc
+0.240 Tw [ (compilation process. N-gram models are not a) 15.000 (w) 10.000 (are of an) 15.000 (y abstract syntax, and so are una) 15.000 (w) 10.000 (are of which symbols are)] TJ
+0.000 0 Td
+1 0 0 1 72.000 326.400 Tm
+0 Tc
+0.000 Tw [ (the same, and which are dif) 25.000 (ferent.)] TJ
+0.000 0 Td
+1 0 0 1 72.000 290.400 Tm
+0 Tc
+0.000 0 Td
+1 0 0 1 72.000 290.400 Tm
+0 Tc
+/F37 10 Tf
+0.000 Tw [ (Results)] TJ
+0.000 0 Td
+1 0 0 1 72.000 254.400 Tm
+0 Tc
+0.000 0 Td
+1 0 0 1 72.000 254.400 Tm
+0 Tc
+0.000 Tw [ (Discussion)] TJ
+0.000 0 Td
+1 0 0 1 72.000 218.400 Tm
+0 Tc
+0.000 0 Td
+1 0 0 1 72.000 218.400 Tm
+0 Tc
+0.000 Tw [ (Conclusion)] TJ
+198.455 0 Td
+1 0 0 1 270.455 36.000 Tm
+0 Tc
+/F5 10 Tf
+0.000 Tw [ (3 December 2026) -19845.500 ] TJ
+1 0 0 1 540.000 0.000 Tm
+0 Tc
+ET Q
+Q
+endstream
+endobj
+8 0 obj << /CreationDate (D:20261203213928-05'00')
+/Creator (groff version 1.24.1)
+/ModDate (D:20261203213928-05'00')
+/Producer (gropdf version 1.24.1)
+>>
+endobj
+1 0 obj << /Pages 2 0 R 
+/Type /Catalog
+>>
+endobj
+2 0 obj << /Count 2
+/Kids [3 0 R  6 0 R  ]
+/MediaBox [0 0 612 792 ]
+/Resources << /Font << /F37 9 0 R 
+/F39 12 0 R 
+/F5 15 0 R 
+>>
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Type /Pages
+>>
+endobj
+5 0 obj << /Length 343
+>>
+stream
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo
+<< /Registry (Adobe)
+/Ordering (UCS)
+/Supplement 0
+>> def
+/CMapName /Adobe-Identity-UCS def
+/CMapType 2 def
+1 begincodespacerange
+<0000> <FFFF>
+endcodespacerange
+1 beginbfrange
+<1f> <1f> <002d>
+endbfrange
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+endstream
+endobj
+18 0 obj << /First 64
+/Length 2829
+/N 9
+/Type /ObjStm
+>>
+stream
+9 0 10 380 11 580 12 818 13 1163 14 1290 15 1491 16 1955 17 2353<< /BaseFont /Times-Bold
+/Encoding 10 0 R 
+/FirstChar 32
+/FontDescriptor 11 0 R 
+/LastChar 121
+/Subtype /Type1
+/Type /Font
+/Widths [250 0 0 0 0 0 0 0 0 0 0 0 0 333 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 500 0 0 667 722 722 0 0 778 0 0 0 0 667 944 722 0 611 0 722 0 0 0 0 1000 0 0 0 0 0 0 0 0 0 500 0 444 556 444 0 500 556 278 0 556 278 833 556 500 0 0 444 389 333 556 0 722 0 500 ]
+>>
+<< /Differences [32 /space 45 /hyphen 63 /question 66 /B /C /D 71 /G 76 /L /M /N 80 /P 82 /R 87 /W 97 /a 99 /c /d /e 103 /g /h /i 107 /k /l /m /n /o 114 /r /s /t /u 119 /w 121 /y ]
+/Type /Encoding
+>>
+<< /Ascent 782
+/CapHeight 692
+/CharSet (/C/a/n/W/e/M/o/d/l/P/r/g/m/i/L/u/s/w/t/h/N/hyphen/G/question/B/c/k/D/y/R)
+/Descent -218
+/Flags 32
+/FontBBox [0 -218 1000 935 ]
+/FontName /Times-Bold
+/ItalicAngle 0
+/StemV 0
+/Type /FontDescriptor
+>>
+<< /BaseFont /Times-Italic
+/Encoding 13 0 R 
+/FirstChar 32
+/FontDescriptor 14 0 R 
+/LastChar 117
+/Subtype /Type1
+/Type /Font
+/Widths [250 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 611 611 667 0 0 0 0 0 0 0 0 0 833 0 0 0 0 611 500 556 0 0 0 0 0 0 0 0 0 0 0 0 500 0 444 500 0 0 0 500 278 278 0 278 0 0 0 0 0 389 0 0 500 ]
+>>
+<< /Differences [32 /space 65 /A /B /C 77 /M 82 /R /S /T 97 /a 99 /c /d 104 /h /i /j 108 /l 114 /r 117 /u ]
+/Type /Encoding
+>>
+<< /Ascent 783
+/CapHeight 668
+/CharSet (/M/i/c/a/j/h/B/u/l/r/d/A/S/T/R/C)
+/Descent -217
+/Flags 96
+/FontBBox [0 -217 1000 883 ]
+/FontName /Times-Italic
+/ItalicAngle -7
+/StemV 0
+/Type /FontDescriptor
+>>
+<< /BaseFont /Times-Roman
+/Encoding 16 0 R 
+/FirstChar 32
+/FontDescriptor 17 0 R 
+/LastChar 128
+/Subtype /Type1
+/Type /Font
+/Widths [250 0 408 0 0 0 0 333 333 333 500 564 250 333 250 278 500 500 500 500 500 0 500 0 0 500 278 278 564 564 0 444 0 722 667 667 722 0 556 722 0 333 0 0 611 889 722 0 556 722 0 556 611 722 0 0 0 0 0 0 0 0 0 0 0 444 500 444 500 444 333 500 500 278 278 500 278 778 500 500 500 500 333 389 278 500 500 722 500 500 444 480 0 0 0 0 556 ]
+>>
+<< /Differences [32 /space 34 /quotedbl 39 /quoteright /parenleft /parenright /asterisk /plus /comma /hyphen /period /slash /zero /one /two /three /four 54 /six 57 /nine /colon /semicolon /less /equal 63 /question 65 /A /B /C /D 70 /F /G 73 /I 76 /L /M /N 80 /P /Q 83 /S /T /U 97 /a /b /c /d /e /f /g /h /i /j /k /l /m /n /o /p /q /r /s /t /u /v /w /x /y /z /braceleft 128 /fi ]
+/Type /Encoding
+>>
+<< /Ascent 782
+/CapHeight 676
+/CharSet (/P/r/o/g/a/m/i/n/l/u/e/s/t/d/b/h/v/y/w/c/k/x/hyphen/p/f/q/period/C/question/T/j/two/three/zero/slash/four/L/fi/F/U/comma/A/M/B/colon/parenleft/equal/semicolon/less/plus/parenright/braceleft/G/N/I/asterisk/quotedbl/S/z/D/six/quoteright/nine/one/Q)
+/Descent -218
+/Flags 32
+/FontBBox [0 -218 1000 898 ]
+/FontName /Times-Roman
+/ItalicAngle 0
+/StemV 0
+/Type /FontDescriptor
+>>
+endstream
+endobj
+19 0 obj << /Info 8 0 R 
+/Length 120
+/Root 1 0 R
+/Size 20
+/Type /XRef
+/W [1 4 1 ]
+>>
+stream
+        ,¸   -.           .   ´      ,Z                               /ç   :Î endstream
+endobj
+trailer
+<<
+/Root 1 0 R
+/Size 20
+>>
+startxref
+15083
+%%EOF

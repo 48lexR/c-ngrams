@@ -6,6 +6,12 @@ from pygments.token import Comment, Name, Number, Operator, String
 # Placeholder emitted in place of every identifier in "c" mode
 IDENTIFIER = "<ID>"
 
+# Markers for the start and end of a file. They are always whole list
+# elements, so they can't collide with real text (in "char" mode every real
+# token is a single character; in "c" mode no C token looks like these).
+START = "<s>"
+END = "</s>"
+
 # C operators, longest first, for maximal-munch splitting. Pygments emits
 # multi-character operators like ">=" as separate one-character tokens.
 _C_OPERATORS = sorted([
@@ -37,15 +43,23 @@ class Tokenizer:
 
     @staticmethod
     def tokenize(text: str, **kwargs) -> list[str]:
-        """I can't believe it's not butter!"""
+        """
+        I can't believe it's not butter!
+
+        The tokens are wrapped in START/END markers. Pass the model's `n` to
+        get n-1 START tokens, so the first real token has a full context.
+        """
         system: str = kwargs.get('system', "") # "" means just use characters
+        n: int = kwargs.get('n', 2)
 
         if system == "":
-            return list(text)
-        if system == "c":
-            return Tokenizer._tokenize_c(text)
+            tokens = list(text)
+        elif system == "c":
+            tokens = Tokenizer._tokenize_c(text)
+        else:
+            raise ValueError(f"Unknown tokenizer system: {system!r}")
 
-        raise ValueError(f"Unknown tokenizer system: {system!r}")
+        return [START] * max(n - 1, 1) + tokens + [END]
 
     @staticmethod
     def _tokenize_c(text: str) -> list[str]:

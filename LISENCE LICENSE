@@ -1,0 +1,11 @@
+##
+# Cheese
+#
+# @file
+# @version 0.1
+
+.PHONY: clean
+clean:
+	rm -f *.c *.db
+
+# end
